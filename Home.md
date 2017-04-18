@@ -10,4 +10,4 @@ __[[Kiri:Moto]]__ Information and Resources
 * [[GCode Variable Substitution]]
 * [[GCode Sender in CAM Mode]]
 
-[Contact Support](mailto:support@grid.space?subject=slicer help) for further help and feedback
+Contact Support at support@grid.space for further help or to provide feedback
