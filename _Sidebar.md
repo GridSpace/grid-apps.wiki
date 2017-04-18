@@ -1,4 +1,4 @@
-**Grid.Space Resources**
+**Kiri:Moto Resources**
 * [YouTube](https://www.youtube.com/channel/UCFxJ2_NriPayIqfhAj-ZcBg)
 * [Twitter](https://twitter.com/grid_space_3d)
 * [Facebook](https://www.facebook.com/grid.space.3d)
