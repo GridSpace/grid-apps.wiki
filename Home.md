@@ -1,0 +1,1 @@
+Kiri:Moto wiki placeholder
