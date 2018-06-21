@@ -49,6 +49,6 @@ workspace            | description
 c                    | open gcode sender
 e                    | open devices dialog
 o                    | open CNC tools dialog
-U                    | create shareable config token
 u                    | import config linked to token
+U                    | create shareable config token
 ?                    | help window ('esc' to dismiss)
