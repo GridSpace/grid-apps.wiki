@@ -6,8 +6,6 @@ l                    | left view
 r                    | right view
 b                    | back view
 s                    | toggle layer view mode
-U                    | create shareable config token
-u                    | import config linked to token
 [shift] mouse-wheel  | change visible layer
 [left-click-drag]    | rotate viewport
 [meta-click-drag]    | pan viewport
@@ -51,4 +49,6 @@ workspace            | description
 c                    | open gcode sender
 e                    | open devices dialog
 o                    | open CNC tools dialog
+U                    | create shareable config token
+u                    | import config linked to token
 ?                    | help window ('esc' to dismiss)
