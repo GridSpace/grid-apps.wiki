@@ -6,6 +6,8 @@ l                    | left view
 r                    | right view
 b                    | back view
 s                    | toggle layer view mode
+U                    | create shareable config token
+u                    | import config linked to token
 [shift] mouse-wheel  | change visible layer
 [left-click-drag]    | rotate viewport
 [meta-click-drag]    | pan viewport
