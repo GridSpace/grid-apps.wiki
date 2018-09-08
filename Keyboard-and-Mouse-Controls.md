@@ -51,4 +51,5 @@ e                    | open devices dialog
 o                    | open CNC tools dialog
 u                    | import config linked to token
 U                    | create shareable config token
+i                    | editable string for selected settings (shareable)
 ?                    | help window ('esc' to dismiss)
