@@ -53,3 +53,7 @@ u                    | import config linked to token
 U                    | create shareable config token
 i                    | editable string for selected settings (shareable)
 ?                    | help window ('esc' to dismiss)
+
+## other notable shortcuts
+
+* double-click a device entry to add/remove from favorites
