@@ -4,8 +4,3 @@
 * [Facebook](https://www.facebook.com/grid.space.3d)
 * [Thingiverse](http://www.thingiverse.com/stewartallen/about)
 * [[Home]] Wiki
-
-**Donations Welcome!**
-* [Square Cash](https://cash.me/$gridspace) Debit
-* [Circle](https://www.circle.com/send) Debit/Bitcoin
-<br> (to circle@grid.space)
