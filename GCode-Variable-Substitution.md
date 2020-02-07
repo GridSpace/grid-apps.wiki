@@ -23,6 +23,9 @@ in "settings"
 *CAM*
 * {tool}       = CAM tool #
 * {tool_name}  = CAM tool name
+* {time}       = dwell time in seconds
+* {time_ms}    = dwell time in milliseconds
+* {time_sec}   = dwell time in seconds
 
 **simple algebraic expressions supported in the form**
 
