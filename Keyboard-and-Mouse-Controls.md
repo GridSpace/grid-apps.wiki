@@ -14,7 +14,6 @@ s                    | toggle layer view mode
 [mouse-wheel]        | zoom viewport
 [middle-click-drag]  | zoom viewport
 [2-touch-pinch]      | zoom viewport
-[meta]-r             | toggle outline render mode
 
 object control       | description
 ---------------------|---------------------------
