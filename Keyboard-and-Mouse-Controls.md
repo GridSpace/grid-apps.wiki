@@ -5,7 +5,7 @@ t                    | top view
 l                    | left view
 r                    | right view
 b                    | back view
-s                    | toggle layer view mode
+v                    | toggle layer view mode
 [shift] mouse-wheel  | change visible layer
 [left-click-drag]    | rotate viewport
 [meta-click-drag]    | pan viewport
@@ -20,6 +20,9 @@ object control       | description
 d                    | duplicate object
 m                    | mirror object
 a                    | arrange objects on table
+s                    | slice all objects
+p                    | preview slice output
+e                    | export gcode
 w                    | toggle wireframe view
 [delete]             | delete selected object(s)
 [arrow-left]         | z-rotate CCW 90 degrees
