@@ -45,7 +45,7 @@ workspace            | description
 [esc]                | deselect objects, close modal dialogs
 [mouse-click]        | (de)select object
 [shift-mouse-click]  | (de)select object multiple
-c                    | open gcode sender
+c                    | open local grid device dialog
 e                    | open devices dialog
 o                    | open CNC tools dialog
 u                    | import config linked to token
