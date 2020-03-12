@@ -11,18 +11,16 @@
 [Video Guides and Tutorials](https://www.youtube.com/playlist?list=PLRoVgyRoWZpumQIKWm7oldx3bjDivqP24)
 <br>[[Keyboard and Mouse Controls]]
 <br>[[GCode Variable Substitution]]
-<br>[[GCode Sender in CAM Mode]]
 <br>[[Print and Other Settings]]
 
-## Community and Help
-[Grid.Space Forums](https://forum.grid.space) for questions, community engagement
-<br>[Report bugs and issues](https://github.com/GridSpace/gridspace.github.io/issues) on GitHub
-
 ## Social Media
-[YouTube](https://www.youtube.com/channel/UCFxJ2_NriPayIqfhAj-ZcBg) for instructional videos
-<br>[Twitter](https://twitter.com/grid_space_3d) for announcements and updates
-<br>[Facebook](https://www.facebook.com/grid.space.3d) because it's obligatory
+[Twitter](https://twitter.com/grid_space_3d) announcements and updates
+<br>[YouTube](https://www.youtube.com/channel/UCFxJ2_NriPayIqfhAj-ZcBg) instructional videos
+<br>[Facebook](https://www.facebook.com/grid.space.3d) user and support group
 <br>[Thingiverse](http://www.thingiverse.com/stewartallen/about) for downloadable designs
+
+## Community and Help
+<br>[Report bugs and issues](https://github.com/GridSpace/gridspace.github.io/issues) on GitHub
 
 Please help grow the community by spreading the word!
 
