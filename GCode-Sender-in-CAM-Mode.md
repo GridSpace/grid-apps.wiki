@@ -1,3 +1,6 @@
+# DEPRECATED
+## Removed from current distributions
+
 Using the sender in [Kiri:Moto's](https://wiki.grid.space/wiki/Home) CAM mode requires the installation of a [Serial Port JSON Server](https://github.com/chilipeppr/serial-port-json-server) on the machine attached to your CNC Mill.  This can be your computer or another one on the network. Here at GRID.SPACE Labs, we have a Pi 3 attached to our X-Carve allowing completely wireless milling :)
 
 ![screenshot](images/kirimoto-gcode-sender.png)
