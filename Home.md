@@ -8,6 +8,5 @@ __[[Kiri:Moto]]__ Information and Resources
 * [Video Guides and Tutorials](https://www.youtube.com/playlist?list=PLRoVgyRoWZpumQIKWm7oldx3bjDivqP24)
 * [[Keyboard and Mouse Controls]]
 * [[GCode Variable Substitution]]
-* [[GCode Sender in CAM Mode]]
 
 Contact Support at support@grid.space for further help or to provide feedback
