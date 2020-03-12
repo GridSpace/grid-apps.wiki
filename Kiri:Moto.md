@@ -1,8 +1,8 @@
 [__Kiri:Moto__](https://grid.space/kiri) is a multi-modal slicing and visualization engine that produces
 
-* 3 axis CNC toolpaths
 * GCode for 3D printers
-* DXG/SVG cut paths for lasers
+* GCode for CNC Mills
+* GCode, DXG, and SVG paths for laser cutters
 
 ## Requirements
 [Kiri:Moto](https://grid.space/kiri) requires a modern [HTML5](https://en.wikipedia.org/wiki/HTML5) compliant browser such as Chrome, Safari, Firefox or Edge with [WebGL](https://en.wikipedia.org/wiki/WebGL) support.  Internet Explorer __will not__ work.  Chrome or Edge under Windows may need updated WebGL drivers. __Please Note__ that it is memory and CPU intensive since it does all of it's processing locally in your browser.  If you are sizing a system to use Kiri:Moto, please plan for at least 8GB of RAM.
@@ -12,6 +12,7 @@
 <br>[[Keyboard and Mouse Controls]]
 <br>[[GCode Variable Substitution]]
 <br>[[Print and Other Settings]]
+<br>[[Profile Persistence]]
 
 ## Social Media
 [Twitter](https://twitter.com/grid_space_3d) announcements and updates
