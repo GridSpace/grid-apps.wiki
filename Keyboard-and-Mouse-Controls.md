@@ -37,6 +37,8 @@ w                    | toggle wireframe view
 [option-arrow-right] | move object(s) right 5mm
 [option-arrow-up]    | move object(s) up 5mm
 [option-arrow-down]  | move object(s) down 5mm
+[meta-click]         | align clicked object face to bed
+[ctrl-click]         | align clicked object face to bed
 
 workspace            | description
 ---------------------|---------------------------
