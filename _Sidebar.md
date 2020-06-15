@@ -4,3 +4,5 @@
 * [Facebook](https://www.facebook.com/grid.space.3d)
 * [Thingiverse](http://www.thingiverse.com/stewartallen/about)
 * [[Home]] Wiki
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/gridspace3d?locale.x=en_US)
