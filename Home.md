@@ -1,7 +1,8 @@
 __[[Kiri:Moto]]__ Information and Resources
+* [Community Forum](https://forum.grid.space) on Grid.Space
 * [Twitter](https://twitter.com/grid_space_3d) announcements
+* [Facebook](https://www.facebook.com/grid.space.3d) users group
 * [YouTube](https://www.youtube.com/playlist?list=PLRoVgyRoWZpumQIKWm7oldx3bjDivqP24) Tutorials
-* [Facebook](https://www.facebook.com/grid.space.3d) user group
 * [[Keyboard and Mouse Controls]]
 * [[GCode Variable Substitution]]
 * [[Profile Persistence]]
